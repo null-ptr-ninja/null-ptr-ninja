@@ -1,16 +1,28 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**null-ptr-ninja/null-ptr-ninja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm null-ptr-ninja 👋
 
-Here are some ideas to get you started:
+### Electronics · PCB Design · Robotics · Avionics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Based in Bengaluru, India · Curious about the hardware behind robots, aircraft, and spacecraft.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/null-ptr-ninja)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sudiir12345/)
+
+</div>
+
+---
+
+## What I'm exploring
+
+- **Electronics & PCB design** — circuits, schematics, board layout, and prototyping
+- **Robotics** — the electronics and hardware that make systems work
+- **Avionics & aerospace** — electronics and systems for aircraft and spacecraft
+
+---
+
+<div align="center">
+
+Learning by building, one circuit at a time.
+
+</div>
